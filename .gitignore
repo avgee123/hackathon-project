@@ -1,0 +1,13 @@
+# Python virtual environment
+realEnv/
+venv/
+.venv/
+__pycache__/
+
+# Frontend / General
+node_modules/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
